@@ -7,7 +7,7 @@ Find out what's wrong with your internet.
 Net Tuned is a free Windows app that checks your connection one step at a time, from your PC to the Wi-Fi, the router, the internet and the websites you use. It tells you in plain words where the problem is and what to do about it. I designed and wrote it myself.
 
 **Download:** [Net-Tuned-Setup.zip](download/Net-Tuned-Setup.zip)
-Version 3.7 for Windows 10 and 11, about 2 MB.
+Version 4.1 for Windows 10 and 11, about 2 MB.
 
 ## What it does
 - **Check my internet:** One press checks every step of your connection and lights each one up, so you can see exactly where it stops.
