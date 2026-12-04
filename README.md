@@ -32,11 +32,13 @@ The installer isn't code-signed yet, so the first time Windows may say "Windows 
 
 ## The Tuned family
 - **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)** keeps your PC in tune.
-- **Net Tuned** finds out what's wrong with your internet.
+- **[Net Tuned](https://github.com/alirezarajabi-dev/net-tuned)** finds out what's wrong with your internet.
+- **[Print Tuned](https://alirezarajabi.com/print-tuned/)** gets your printer working again.
+- **[Note Tuned](https://github.com/alirezarajabi-dev/note-tuned)** keeps your notes one touch away.
 
 ## Source code
 This repository only shows the app. The source code is private and isn't published here.
 
-<img src="images/ar-logo.png" width="44" alt="AR"> Made with ❤ by **Alireza Rajabi** (support@bizkonic.com)
+<img src="images/ar-logo.png" width="44" alt="AR"> Made by **Alireza Rajabi** (support@bizkonic.com)
 
-© 2026 Alireza Rajabi. All rights reserved.
+Copyright 2026 Alireza Rajabi. All rights reserved.
