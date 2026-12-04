@@ -20,6 +20,12 @@ Version 4.1 for Windows 10 and 11, about 2 MB.
 
 It also has light and dark modes, color themes, and a friendly robot that shows you how things are going.
 
+## Screenshots
+
+<img src="screenshots/1-home.png" width="640" alt="Net Tuned home screen">
+
+The home screen checks every step from your PC to the internet and tells you in plain words where the problem is.
+
 ## Safety
 Net Tuned asks you first before doing anything that could disconnect you or change a setting. DNS changes can always be undone. Saved Wi-Fi passwords stay hidden until you choose to see them. Nothing leaves your PC: there are no accounts, no ads and no tracking, and the app only runs when you open it.
 
