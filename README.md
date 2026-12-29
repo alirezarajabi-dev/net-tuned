@@ -1,6 +1,6 @@
-<img src="images/net-tuned-robot.png" width="110" align="right" alt="Net Tuned">
-
 # Net Tuned
+
+<img src="images/net-tuned-robot.png" width="110" align="right" alt="Net Tuned">
 
 Find out what's wrong with your internet.
 
@@ -38,9 +38,11 @@ The installer isn't code-signed yet, so the first time Windows may say "Windows 
 
 ## The Tuned family
 - **[PC Tuned](https://github.com/alirezarajabi-dev/pc-tuned)** keeps your PC in tune.
+- **[Disk Tuned](https://github.com/alirezarajabi-dev/disk-tuned)** shows what's filling your disk.
 - **[Net Tuned](https://github.com/alirezarajabi-dev/net-tuned)** finds out what's wrong with your internet.
 - **[Print Tuned](https://alirezarajabi.com/print-tuned/)** gets your printer working again.
 - **[Note Tuned](https://github.com/alirezarajabi-dev/note-tuned)** keeps your notes one touch away.
+- **[Type Tuned](https://alirezarajabi.com/type-tuned/)** fixes text typed in the wrong keyboard language.
 
 ## Source code
 This repository only shows the app. The source code is private and isn't published here.
